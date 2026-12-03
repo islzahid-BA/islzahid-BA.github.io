@@ -722,10 +722,3 @@ h1.slide-line{font:400 clamp(30px,4vw,58px)/1.1 var(--serif);max-width:900px}
 /* ASF Ops: "still evolving" note */
 .evolving{display:inline-block;max-width:880px;margin:6px 0 4px;padding:12px 16px;background:#fbf3e2;border-left:4px solid #c9a24f;font-size:15px;line-height:1.6}
 .evolving b{font-weight:700}
-.stack-box{margin-top:44px;border:1.5px solid var(--ink);background:#fffdf6;padding:26px 30px;box-shadow:8px 9px 0 #0001}
-.stack{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 34px}
-.stack li{padding:14px 0;border-top:1px solid #17201826;line-height:1.55}
-.stack b{display:block;font:400 19px var(--serif);margin-bottom:3px}
-.stack span{font-size:15px;color:#3f473f}
-.stack{grid-template-columns:repeat(3,1fr)}
-@media(max-width:900px){.stack{grid-template-columns:1fr}}
